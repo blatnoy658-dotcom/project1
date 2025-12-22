@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets\style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 09-Dec-2025 at 17:27:39 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">2 tests took 00:01:23.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" disabled/>
+            <span class="failed">0 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">2 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.14.0&#34;, &#34;Platform&#34;: &#34;Windows-11-10.0.26200-SP0&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;9.0.2&#34;, &#34;pluggy&#34;: &#34;1.6.0&#34;}, &#34;Plugins&#34;: {&#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;}, &#34;JAVA_HOME&#34;: &#34;C:\\Program Files\\Android\\Android Studio\\jbr&#34;}, &#34;tests&#34;: {&#34;tests/test_cart.py::test_cart_full_flow&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_cart.py::test_cart_full_flow&#34;, &#34;duration&#34;: &#34;00:01:17&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_cart.py::test_cart_full_flow&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:01:17&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\nffmpeg version 2025-12-07-git-c4d22f2d2c-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers\r\n  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)\r\n  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\r\n  libavutil      60. 19.101 / 60. 19.101\r\n  libavcodec     62. 22.101 / 62. 22.101\r\n  libavformat    62.  6.103 / 62.  6.103\r\n  libavdevice    62.  2.100 / 62.  2.100\r\n  libavfilter    11. 10.101 / 11. 10.101\r\n  libswscale      9.  3.100 /  9.  3.100\r\n  libswresample   6.  2.100 /  6.  2.100\r\n[gdigrab @ 000001d7b3397e00] Capturing whole desktop as 3840x4560x32 at (0,-2160)\r\n[gdigrab @ 000001d7b3397e00] Stream #0: not enough frames to estimate rate; consider increasing probesize\r\nInput #0, gdigrab, from &amp;#x27;desktop&amp;#x27;:\r\n  Duration: N/A, start: 1765283178.445198, bitrate: 16809996 kb/s\r\n  Stream #0:0: Video: bmp, bgra, 3840x4560, 16809996 kb/s, 30 fps, 1000k tbr, 1000k tbn, start 1765283178.445198\r\nStream mapping:\r\n  Stream #0:0 -&amp;gt; #0:0 (bmp (native) -&amp;gt; h264 (libx264))\r\nPress [q] to stop, [?] for help\r\n[libx264 @ 000001d7b339e680] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2\r\n[libx264 @ 000001d7b339e680] profile High 4:4:4 Predictive, level 6.0, 4:4:4, 8-bit\r\n[libx264 @ 000001d7b339e680] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=4 threads=30 lookahead_threads=5 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00\r\nOutput #0, mp4, to &amp;#x27;video_1765283177.mp4&amp;#x27;:\r\n  Metadata:\r\n    encoder         : Lavf62.6.103\r\n  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv444p(tv, progressive), 3840x4560, q=2-31, 30 fps, 15360 tbn\r\n    Metadata:\r\n      encoder         : Lavc62.22.101 libx264\r\n    Side data:\r\n      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A\r\nframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.51    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.02    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.53    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.05    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.57    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.09    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:03.61    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.12    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:04.63    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:05.16    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:05.67    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:06.18    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:06.70    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:07.21    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:07.73    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:08.24    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:08.76    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:09.27    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:09.79    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:10.30    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:10.82    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:11.34    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:11.86    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:12.37    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:12.88    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:13.41    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:13.92    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:14.43    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:14.94    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:15.46    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:15.97    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:16.50    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:17.02    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:17.53    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:18.04    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:18.55    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:19.07    \rframe=    2 fps=0.1 q=22.0 size=     256KiB time=-00:00:00.16 bitrate=N/A speed=N/A elapsed=0:00:19.59    \rframe=    4 fps=0.2 q=22.0 size=     256KiB time=00:00:00.30 bitrate=6991.8kbits/s speed=0.0149x elapsed=0:00:20.11    \rframe=    6 fps=0.3 q=22.0 size=     256KiB time=00:00:00.66 bitrate=3146.3kbits/s speed=0.0323x elapsed=0:00:20.63    \rframe=    8 fps=0.4 q=22.0 size=     256KiB time=00:00:01.03 bitrate=2029.9kbits/s speed=0.0489x elapsed=0:00:21.14    \rframe=   11 fps=0.5 q=22.0 size=     256KiB time=00:00:01.70 bitrate=1233.8kbits/s speed=0.0785x elapsed=0:00:21.65    \rframe=   13 fps=0.6 q=22.0 size=     256KiB time=00:00:02.10 bitrate= 998.8kbits/s speed=0.0947x elapsed=0:00:22.17    \rframe=   14 fps=0.6 q=22.0 size=     256KiB time=00:00:02.30 bitrate= 912.0kbits/s speed=0.101x elapsed=0:00:22.68    \rframe=   16 fps=0.7 q=22.0 size=     512KiB time=00:00:02.70 bitrate=1553.6kbits/s speed=0.116x elapsed=0:00:23.20    \rframe=   18 fps=0.8 q=22.0 size=    1280KiB time=00:00:03.13 bitrate=3346.6kbits/s speed=0.132x elapsed=0:00:23.71    \rframe=   20 fps=0.8 q=22.0 size=    1280KiB time=00:00:03.66 bitrate=2859.9kbits/s speed=0.151x elapsed=0:00:24.22    \rframe=   22 fps=0.9 q=22.0 size=    1280KiB time=00:00:04.23 bitrate=2477.0kbits/s speed=0.171x elapsed=0:00:24.75    \rframe=   24 fps=0.9 q=22.0 size=    1280KiB time=00:00:04.76 bitrate=2199.9kbits/s speed=0.189x elapsed=0:00:25.26    \rframe=   27 fps=1.0 q=22.0 size=    1280KiB time=00:00:05.56 bitrate=1883.7kbits/s speed=0.216x elapsed=0:00:25.78    \rframe=   29 fps=1.1 q=22.0 size=    1280KiB time=00:00:06.10 bitrate=1719.0kbits/s speed=0.232x elapsed=0:00:26.29    \rframe=   31 fps=1.2 q=22.0 size=    1536KiB time=00:00:06.60 bitrate=1906.6kbits/s speed=0.246x elapsed=0:00:26.81    \rframe=   33 fps=1.2 q=22.0 size=    1536KiB time=00:00:07.06 bitrate=1780.7kbits/s speed=0.259x elapsed=0:00:27.32    \rframe=   34 fps=1.2 q=22.0 size=    1536KiB time=00:00:07.33 bitrate=1715.9kbits/s speed=0.263x elapsed=0:00:27.84    \rframe=   36 fps=1.3 q=22.0 size=    1536KiB time=00:00:07.83 bitrate=1606.4kbits/s speed=0.276x elapsed=0:00:28.35    \rframe=   39 fps=1.4 q=21.0 size=    1536KiB time=00:00:08.53 bitrate=1474.6kbits/s speed=0.296x elapsed=0:00:28.86    \rframe=   40 fps=1.4 q=21.0 size=    1536KiB time=00:00:08.83 bitrate=1424.5kbits/s speed=0.301x elapsed=0:00:29.39    \rframe=   42 fps=1.4 q=21.0 size=    1536KiB time=00:00:09.33 bitrate=1348.2kbits/s speed=0.312x elapsed=0:00:29.91    \rframe=   44 fps=1.4 q=21.0 size=    1792KiB time=00:00:09.80 bitrate=1498.0kbits/s speed=0.322x elapsed=0:00:30.42    \rframe=   46 fps=1.5 q=21.0 size=    1792KiB time=00:00:10.33 bitrate=1420.7kbits/s speed=0.334x elapsed=0:00:30.94    \rframe=   48 fps=1.5 q=22.0 size=    1792KiB time=00:00:10.86 bitrate=1351.0kbits/s speed=0.345x elapsed=0:00:31.45    \rframe=   50 fps=1.6 q=22.0 size=    1792KiB time=00:00:11.40 bitrate=1287.8kbits/s speed=0.357x elapsed=0:00:31.96    \rframe=   52 fps=1.6 q=22.0 size=    1792KiB time=00:00:11.93 bitrate=1230.2kbits/s speed=0.367x elapsed=0:00:32.47    \rframe=   54 fps=1.6 q=22.0 size=    1792KiB time=00:00:12.46 bitrate=1177.6kbits/s speed=0.378x elapsed=0:00:33.00    \rframe=   56 fps=1.7 q=22.0 size=    1792KiB time=00:00:13.00 bitrate=1129.3kbits/s speed=0.388x elapsed=0:00:33.52    \rframe=   58 fps=1.7 q=22.0 size=    1792KiB time=00:00:13.46 bitrate=1090.1kbits/s speed=0.396x elapsed=0:00:34.03    \rframe=   60 fps=1.7 q=22.0 size=    1792KiB time=00:00:14.00 bitrate=1048.6kbits/s speed=0.405x elapsed=0:00:34.54    \rframe=   61 fps=1.7 q=22.0 size=    1792KiB time=00:00:14.30 bitrate=1026.6kbits/s speed=0.408x elapsed=0:00:35.06    \rframe=   64 fps=1.8 q=22.0 size=    1792KiB time=00:00:15.10 bitrate= 972.2kbits/s speed=0.424x elapsed=0:00:35.57    \rframe=   66 fps=1.8 q=22.0 size=    1792KiB time=00:00:15.80 bitrate= 929.1kbits/s speed=0.438x elapsed=0:00:36.09    \rframe=   68 fps=1.9 q=22.0 size=    1792KiB time=00:00:16.33 bitrate= 898.8kbits/s speed=0.446x elapsed=0:00:36.60    \rframe=   70 fps=1.9 q=22.0 size=    1792KiB time=00:00:16.96 bitrate= 865.3kbits/s speed=0.457x elapsed=0:00:37.12    \rframe=   72 fps=1.9 q=22.0 size=    1792KiB time=00:00:17.53 bitrate= 837.3kbits/s speed=0.466x elapsed=0:00:37.64    \rframe=   74 fps=1.9 q=22.0 size=    1792KiB time=00:00:18.16 bitrate= 808.1kbits/s speed=0.476x elapsed=0:00:38.15    \rframe=   76 fps=2.0 q=22.0 size=    1792KiB time=00:00:18.73 bitrate= 783.7kbits/s speed=0.484x elapsed=0:00:38.67    \rframe=   78 fps=2.0 q=22.0 size=    2048KiB time=00:00:19.30 bitrate= 869.3kbits/s speed=0.493x elapsed=0:00:39.18    \rframe=   80 fps=2.0 q=22.0 size=    2048KiB time=00:00:19.86 bitrate= 844.5kbits/s speed= 0.5x elapsed=0:00:39.69    \rframe=   82 fps=2.0 q=22.0 size=    2048KiB time=00:00:20.36 bitrate= 823.8kbits/s speed=0.506x elapsed=0:00:40.21    \rframe=   84 fps=2.1 q=22.0 size=    2048KiB time=00:00:20.93 bitrate= 801.5kbits/s speed=0.514x elapsed=0:00:40.72    \rframe=   86 fps=2.1 q=22.0 size=    2048KiB time=00:00:21.40 bitrate= 784.0kbits/s speed=0.519x elapsed=0:00:41.24    \rframe=   88 fps=2.1 q=22.0 size=    2048KiB time=00:00:21.86 bitrate= 767.3kbits/s speed=0.523x elapsed=0:00:41.77    \rframe=   90 fps=2.1 q=22.0 size=    2048KiB time=00:00:22.40 bitrate= 749.0kbits/s speed=0.53x elapsed=0:00:42.28    \rframe=   93 fps=2.2 q=22.0 size=    2048KiB time=00:00:23.20 bitrate= 723.2kbits/s speed=0.542x elapsed=0:00:42.80    \rframe=   95 fps=2.2 q=22.0 size=    2048KiB time=00:00:23.70 bitrate= 707.9kbits/s speed=0.547x elapsed=0:00:43.30    \rframe=   97 fps=2.2 q=22.0 size=    2816KiB time=00:00:24.23 bitrate= 952.0kbits/s speed=0.553x elapsed=0:00:43.81    \rframe=   98 fps=2.2 q=22.0 size=    2816KiB time=00:00:24.50 bitrate= 941.6kbits/s speed=0.552x elapsed=0:00:44.34    \rframe=  100 fps=2.2 q=22.0 size=    2816KiB time=00:00:25.03 bitrate= 921.5kbits/s speed=0.558x elapsed=0:00:44.85    \rframe=  102 fps=2.2 q=22.0 size=    2816KiB time=00:00:25.53 bitrate= 903.5kbits/s speed=0.563x elapsed=0:00:45.36    \rframe=  104 fps=2.3 q=22.0 size=    2816KiB time=00:00:26.03 bitrate= 886.1kbits/s speed=0.567x elapsed=0:00:45.89    \rframe=  106 fps=2.3 q=22.0 size=    2816KiB time=00:00:26.50 bitrate= 870.5kbits/s speed=0.571x elapsed=0:00:46.41    \rframe=  108 fps=2.3 q=22.0 size=    2816KiB time=00:00:27.03 bitrate= 853.4kbits/s speed=0.576x elapsed=0:00:46.92    \rframe=  110 fps=2.3 q=22.0 size=    3328KiB time=00:00:27.53 bitrate= 990.2kbits/s speed=0.58x elapsed=0:00:47.44    \rframe=  112 fps=2.3 q=22.0 size=    3328KiB time=00:00:28.10 bitrate= 970.2kbits/s speed=0.586x elapsed=0:00:47.97    \rframe=  114 fps=2.4 q=22.0 size=    3328KiB time=00:00:28.60 bitrate= 953.3kbits/s speed=0.59x elapsed=0:00:48.49    \rframe=  116 fps=2.4 q=22.0 size=    3328KiB time=00:00:29.06 bitrate= 938.0kbits/s speed=0.593x elapsed=0:00:49.00    \rframe=  118 fps=2.4 q=22.0 size=    3328KiB time=00:00:29.63 bitrate= 920.0kbits/s speed=0.598x elapsed=0:00:49.52    \rframe=  121 fps=2.4 q=22.0 size=    3328KiB time=00:00:30.46 bitrate= 894.9kbits/s speed=0.609x elapsed=0:00:50.03    \rframe=  122 fps=2.4 q=22.0 size=    3328KiB time=00:00:30.70 bitrate= 888.1kbits/s speed=0.607x elapsed=0:00:50.54    \rframe=  124 fps=2.4 q=22.0 size=    3328KiB time=00:00:31.23 bitrate= 872.9kbits/s speed=0.612x elapsed=0:00:51.05    \rframe=  126 fps=2.4 q=22.0 size=    3328KiB time=00:00:31.83 bitrate= 856.4kbits/s speed=0.617x elapsed=0:00:51.57    \rframe=  129 fps=2.5 q=22.0 size=    3328KiB time=00:00:32.60 bitrate= 836.3kbits/s speed=0.626x elapsed=0:00:52.08    \rframe=  131 fps=2.5 q=22.0 size=    3328KiB time=00:00:33.10 bitrate= 823.7kbits/s speed=0.629x elapsed=0:00:52.60    \rframe=  133 fps=2.5 q=22.0 size=    3328KiB time=00:00:33.70 bitrate= 809.0kbits/s speed=0.634x elapsed=0:00:53.11    \rframe=  135 fps=2.5 q=22.0 size=    3328KiB time=00:00:34.20 bitrate= 797.2kbits/s speed=0.638x elapsed=0:00:53.63    \rframe=  137 fps=2.5 q=22.0 size=    3584KiB time=00:00:34.76 bitrate= 844.5kbits/s speed=0.642x elapsed=0:00:54.16    \rframe=  139 fps=2.5 q=22.0 size=    3584KiB time=00:00:35.26 bitrate= 832.5kbits/s speed=0.645x elapsed=0:00:54.67    \rframe=  141 fps=2.6 q=22.0 size=    3584KiB time=00:00:35.80 bitrate= 820.1kbits/s speed=0.649x elapsed=0:00:55.18    \rframe=  143 fps=2.6 q=22.0 size=    3584KiB time=00:00:36.23 bitrate= 810.3kbits/s speed=0.65x elapsed=0:00:55.70    \rframe=  145 fps=2.6 q=22.0 size=    3584KiB time=00:00:36.70 bitrate= 800.0kbits/s speed=0.653x elapsed=0:00:56.21    \rframe=  147 fps=2.6 q=21.0 size=    3584KiB time=00:00:37.16 bitrate= 790.0kbits/s speed=0.655x elapsed=0:00:56.73    \rframe=  149 fps=2.6 q=22.0 size=    4352KiB time=00:00:37.70 bitrate= 945.7kbits/s speed=0.659x elapsed=0:00:57.24    \rframe=  151 fps=2.6 q=22.0 size=    4352KiB time=00:00:38.26 bitrate= 931.7kbits/s speed=0.662x elapsed=0:00:57.77    \rframe=  153 fps=2.6 q=22.0 size=    4352KiB time=00:00:38.76 bitrate= 919.7kbits/s speed=0.665x elapsed=0:00:58.28    \rframe=  155 fps=2.6 q=22.0 size=    4352KiB time=00:00:39.26 bitrate= 907.9kbits/s speed=0.668x elapsed=0:00:58.80    \rframe=  157 fps=2.6 q=22.0 size=    4352KiB time=00:00:39.76 bitrate= 896.5kbits/s speed=0.67x elapsed=0:00:59.33    \rframe=  159 fps=2.7 q=22.0 size=    4352KiB time=00:00:40.30 bitrate= 884.7kbits/s speed=0.673x elapsed=0:00:59.84    \rframe=  161 fps=2.7 q=22.0 size=    4864KiB time=00:00:40.80 bitrate= 976.6kbits/s speed=0.676x elapsed=0:01:00.36    \rframe=  163 fps=2.7 q=22.0 size=    4864KiB time=00:00:41.30 bitrate= 964.8kbits/s speed=0.678x elapsed=0:01:00.87    \rframe=  165 fps=2.7 q=22.0 size=    4864KiB time=00:00:41.83 bitrate= 952.5kbits/s speed=0.681x elapsed=0:01:01.39    \rframe=  167 fps=2.7 q=22.0 size=    4864KiB time=00:00:42.33 bitrate= 941.3kbits/s speed=0.684x elapsed=0:01:01.90    \rframe=  169 fps=2.7 q=22.0 size=    4864KiB time=00:00:42.80 bitrate= 931.0kbits/s speed=0.686x elapsed=0:01:02.41    \rframe=  171 fps=2.7 q=22.0 size=    4864KiB time=00:00:43.26 bitrate= 920.9kbits/s speed=0.688x elapsed=0:01:02.92    \rframe=  173 fps=2.7 q=22.0 size=    5376KiB time=00:00:43.76 bitrate=1006.3kbits/s speed=0.69x elapsed=0:01:03.45    \rframe=  175 fps=2.7 q=22.0 size=    5376KiB time=00:00:44.26 bitrate= 994.9kbits/s speed=0.692x elapsed=0:01:03.97    \rframe=  177 fps=2.7 q=22.0 size=    5376KiB time=00:00:44.86 bitrate= 981.6kbits/s speed=0.696x elapsed=0:01:04.48    \rframe=  179 fps=2.8 q=22.0 size=    5376KiB time=00:00:45.40 bitrate= 970.1kbits/s speed=0.699x elapsed=0:01:04.99    \rframe=  181 fps=2.8 q=22.0 size=    5376KiB time=00:00:45.93 bitrate= 958.8kbits/s speed=0.701x elapsed=0:01:05.51    \rframe=  183 fps=2.8 q=22.0 size=    5376KiB time=00:00:46.50 bitrate= 947.1kbits/s speed=0.704x elapsed=0:01:06.02    \rframe=  185 fps=2.8 q=22.0 size=    5632KiB time=00:00:46.96 bitrate= 982.4kbits/s speed=0.706x elapsed=0:01:06.53    \rframe=  187 fps=2.8 q=22.0 size=    5632KiB time=00:00:47.46 bitrate= 972.0kbits/s speed=0.708x elapsed=0:01:07.05    \rframe=  189 fps=2.8 q=22.0 size=    5888KiB time=00:00:48.03 bitrate=1004.2kbits/s speed=0.711x elapsed=0:01:07.57    \rframe=  191 fps=2.8 q=22.0 size=    5888KiB time=00:00:48.53 bitrate= 993.9kbits/s speed=0.713x elapsed=0:01:08.08    \rframe=  193 fps=2.8 q=22.0 size=    5888KiB time=00:00:49.03 bitrate= 983.7kbits/s speed=0.715x elapsed=0:01:08.61    \rframe=  195 fps=2.8 q=22.0 size=    5888KiB time=00:00:49.50 bitrate= 974.4kbits/s speed=0.716x elapsed=0:01:09.12    \rframe=  197 fps=2.8 q=22.0 size=    5888KiB time=00:00:50.03 bitrate= 964.1kbits/s speed=0.718x elapsed=0:01:09.64    \rframe=  199 fps=2.8 q=22.0 size=    6400KiB time=00:00:50.53 bitrate=1037.5kbits/s speed=0.72x elapsed=0:01:10.15    \rframe=  201 fps=2.8 q=22.0 size=    6400KiB time=00:00:51.10 bitrate=1026.0kbits/s speed=0.723x elapsed=0:01:10.67    \rframe=  203 fps=2.9 q=22.0 size=    6400KiB time=00:00:51.60 bitrate=1016.1kbits/s speed=0.725x elapsed=0:01:11.18    \rframe=  205 fps=2.9 q=22.0 size=    6400KiB time=00:00:52.10 bitrate=1006.3kbits/s speed=0.727x elapsed=0:01:11.69    \r--------------------------- Captured stdout teardown ---------------------------\n\u2705 \u0412\u0438\u0434\u0435\u043e \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u043e: video_1765283177.mp4\n&#34;}], &#34;tests/test_login_only.py::test_login_only&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;tests/test_login_only.py::test_login_only&#34;, &#34;duration&#34;: &#34;00:00:06&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;tests/test_login_only.py::test_login_only&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:06&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stderr call -----------------------------\nffmpeg version 2025-12-07-git-c4d22f2d2c-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers\r\n  built with gcc 15.2.0 (Rev8, Built by MSYS2 project)\r\n  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband\r\n  libavutil      60. 19.101 / 60. 19.101\r\n  libavcodec     62. 22.101 / 62. 22.101\r\n  libavformat    62.  6.103 / 62.  6.103\r\n  libavdevice    62.  2.100 / 62.  2.100\r\n  libavfilter    11. 10.101 / 11. 10.101\r\n  libswscale      9.  3.100 /  9.  3.100\r\n  libswresample   6.  2.100 /  6.  2.100\r\n[gdigrab @ 00000271ef0f7e00] Capturing whole desktop as 3840x4560x32 at (0,-2160)\r\n[gdigrab @ 00000271ef0f7e00] Stream #0: not enough frames to estimate rate; consider increasing probesize\r\nInput #0, gdigrab, from &amp;#x27;desktop&amp;#x27;:\r\n  Duration: N/A, start: 1765283254.577031, bitrate: 16809996 kb/s\r\n  Stream #0:0: Video: bmp, bgra, 3840x4560, 16809996 kb/s, 30 fps, 1000k tbr, 1000k tbn, start 1765283254.577031\r\nStream mapping:\r\n  Stream #0:0 -&amp;gt; #0:0 (bmp (native) -&amp;gt; h264 (libx264))\r\nPress [q] to stop, [?] for help\r\n[libx264 @ 00000271ef0fe680] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2\r\n[libx264 @ 00000271ef0fe680] profile High 4:4:4 Predictive, level 6.0, 4:4:4, 8-bit\r\n[libx264 @ 00000271ef0fe680] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=4 threads=30 lookahead_threads=5 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00\r\nOutput #0, mp4, to &amp;#x27;video_1765283254.mp4&amp;#x27;:\r\n  Metadata:\r\n    encoder         : Lavf62.6.103\r\n  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv444p(tv, progressive), 3840x4560, q=2-31, 30 fps, 15360 tbn\r\n    Metadata:\r\n      encoder         : Lavc62.22.101 libx264\r\n    Side data:\r\n      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A\r\nframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.51    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.03    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.54    \rframe=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:02.05    \r--------------------------- Captured stdout teardown ---------------------------\n\u2705 \u0412\u0438\u0434\u0435\u043e \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u043e: video_1765283254.mp4\n&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>
